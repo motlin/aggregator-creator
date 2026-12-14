@@ -59,7 +59,7 @@
 		"fs-extra": "11.4.1",
 		"inquirer": "14.3.1",
 		"xml2js": "0.6.2",
-		"xmlbuilder2": "4.0.3",
+		"xmlbuilder2": "4.1.0",
 		"zod": "4.6.7"
 	},
 	"devDependencies":
