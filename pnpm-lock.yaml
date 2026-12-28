@@ -181,8 +181,8 @@ importers:
         specifier: 4.11.6
         version: 4.11.6
       '@oclif/plugin-help':
-        specifier: 7.0.13
-        version: 7.0.13
+        specifier: 7.0.15
+        version: 7.0.15
       chalk:
         specifier: 6.0.1
         version: 6.0.1
@@ -875,8 +875,12 @@ packages:
     resolution: {integrity: sha512-1uljF/F9RWNe1ZM+KKTUzIGmLmfhrfMFw39ZV6OFKKGRIil9HavTlbknhyOw63lGWxdwgEnlcVJlJqF/g9CJ0Q==}
     engines: {node: '>=22.0.0'}
 
-  '@oclif/plugin-help@7.0.13':
-    resolution: {integrity: sha512-JhT03ovbzGfQ+E/v75MDToDQHJxr6aFXxy8z9BGxaaBGg8v/YCT3peg+XQkvuf3InMaugGqq5vxxXx8V6zE0BA==}
+  '@oclif/core@5.1.18':
+    resolution: {integrity: sha512-+xOC24L+EkmOD6dag7+8YVwg3gBZMLwGfy5AvUB8u3tCyAy1y4oeg0xRczAHbNHeLdGLhmQNnDX5oBP6a7UHKg==}
+    engines: {node: '>=22.0.0'}
+
+  '@oclif/plugin-help@7.0.15':
+    resolution: {integrity: sha512-uxWOCImQbVcvpitkbh05ZRbhwkZHNlo0dzYlSFoUSlnjxGXGF0453LC0vMtujJQicZg0r5tEu5N6jrQhPOI+mw==}
     engines: {node: '>=22.0.0'}
 
   '@oclif/plugin-not-found@4.0.7':
@@ -3859,9 +3863,30 @@ snapshots:
       wrap-ansi: 7.0.0
       wsl-utils: 0.4.0
 
-  '@oclif/plugin-help@7.0.13':
+  '@oclif/core@5.1.18':
     dependencies:
-      '@oclif/core': 5.1.17
+      ansi-escapes: 4.3.2
+      ansis: 3.17.0
+      clean-stack: 3.0.1
+      cli-spinners: 2.9.2
+      debug: 4.4.3(supports-color@8.1.1)
+      ejs: 6.0.1
+      get-package-type: 0.1.0
+      indent-string: 4.0.0
+      lilconfig: 3.1.3
+      minimatch: 11.0.12
+      semver: 7.8.5
+      string-width: 4.2.3
+      supports-color: 8.1.1
+      tinyglobby: 0.2.17
+      widest-line: 3.1.0
+      wordwrap: 1.0.0
+      wrap-ansi: 7.0.0
+      wsl-utils: 0.4.0
+
+  '@oclif/plugin-help@7.0.15':
+    dependencies:
+      '@oclif/core': 5.1.18
 
   '@oclif/plugin-not-found@4.0.7(@types/node@26.6.12)':
     dependencies:
@@ -5395,7 +5420,7 @@ snapshots:
       '@inquirer/input': 2.3.0
       '@inquirer/select': 2.5.0
       '@oclif/core': 5.1.17
-      '@oclif/plugin-help': 7.0.13
+      '@oclif/plugin-help': 7.0.15
       '@oclif/plugin-not-found': 4.0.7(@types/node@26.6.12)
       '@oclif/plugin-warn-if-update-available': 4.0.5(supports-color@8.1.1)
       ansis: 3.17.0
